@@ -1,0 +1,7 @@
+chapter39/mystat
+chapter39/myls
+chapter39/mytail
+chapter39/myfind
+.DS_Store
+__pycache__/
+*.pyc
